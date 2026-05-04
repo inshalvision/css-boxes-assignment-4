@@ -1,0 +1,24 @@
+.product-card{
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px; 
+    background: #b3afaf;
+    border: 14px solid transparent;
+    border-image: url(./image/border-image.png) 23 round; 
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px gray ;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+}
+.product-title{
+    text-align: center;
+    font-weight: bold;
+}
+.product-description{
+    height: 100px;
+    overflow-y: scroll;
+}
+
